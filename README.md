@@ -29,8 +29,7 @@ Running `npm run dev` starts both Astro and the TinaCMS local server. The CMS ad
 │   ├── global/              #   Site-wide settings (nav, footer, social links)
 │   ├── pages/               #   Block-based pages (home)
 │   ├── products/            #   Product pages (building-blocks, publicity, slate)
-│   ├── solutions/           #   Solution pages (code-enforcement, rental registration)
-│   └── team/                #   Team members
+│   └── solutions/           #   Solution pages (code-enforcement, rental registration)
 ├── public/
 │   ├── admin/               #   TinaCMS admin UI (generated, gitignored contents)
 │   ├── city_seals/          #   City seal images
@@ -48,7 +47,6 @@ Running `npm run dev` starts both Astro and the TinaCMS local server. The CMS ad
 │   │   ├── index.astro      #   Home page
 │   │   ├── about.astro      #   About page
 │   │   ├── careers.astro    #   Careers page
-│   │   ├── team.astro       #   Team page
 │   │   ├── products/[slug].astro    # Dynamic product pages
 │   │   └── solutions/[slug].astro   # Dynamic solution pages
 │   └── styles/
@@ -65,13 +63,13 @@ Running `npm run dev` starts both Astro and the TinaCMS local server. The CMS ad
 
 ### Using the CMS (no coding required)
 
-TinaCMS provides a visual editing interface for all site content. You don't need to touch any code to update text, add team members, post jobs, or manage pages.
+TinaCMS provides a visual editing interface for all site content. You don't need to touch any code to update text, post jobs, or manage pages.
 
 **Getting started:**
 
 1. Ask a developer to start the local dev server (`npm run dev`)
 2. Open your browser to `http://localhost:4321/admin/`
-3. You'll see a sidebar listing all content sections (Pages, Products, Solutions, Team, etc.)
+3. You'll see a sidebar listing all content sections (Pages, Products, Solutions, etc.)
 4. Click into any section, then click the item you want to edit
 5. Make your changes in the form fields — you'll see a live preview on the right
 6. Click **Save** when you're done. Your changes are saved to the project files automatically.
@@ -80,7 +78,6 @@ TinaCMS provides a visual editing interface for all site content. You don't need
 
 - **Edit the homepage:** Go to Pages > home. The page is built from blocks (Hero, Features, Stats, etc.) that you can reorder and edit individually.
 - **Update navigation or footer:** Go to Global Settings > site. You can add, remove, or reorder nav links and update social links and footer text.
-- **Add a team member:** Go to Team > team, scroll to the Members list, and click "Add Team Members" to create a new entry with name, title, bio, and photo.
 - **Post a job opening:** Go to Careers > careers, scroll to Job Postings, and click "Add Job Postings" to fill in title, department, location, type, and apply link.
 - **Add a new product or solution:** Go to Products or Solutions, click "Create New", and fill in the title, slug (this becomes the URL, e.g. `my-product` becomes `/products/my-product`), and content fields.
 - **Upload images:** When editing a photo or image field, TinaCMS lets you upload files directly. Uploaded media is stored in `public/uploads/`.
@@ -104,7 +101,6 @@ All content lives in `content/` as JSON files. Each file maps to a TinaCMS colle
 | Products         | `content/products/`     | One JSON file per product; uses `slug` for URL   |
 | Solutions        | `content/solutions/`    | One JSON file per solution; uses `slug` for URL  |
 | About            | `content/about/`        | About page: history, milestones                  |
-| Team             | `content/team/`         | Team member list with bios and photos            |
 | Careers          | `content/careers/`      | Job listings, culture section, featured posts    |
 
 ### Adding a new product or solution page

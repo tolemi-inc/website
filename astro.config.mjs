@@ -16,8 +16,8 @@ export default defineConfig({
   integrations: [
     react(),
     keystatic(),
-    // Leave out the CMS login and pages marked noindex.
-    sitemap({ filter: (page) => !/\/(cms|keystatic|team)(\/|$)/.test(new URL(page).pathname) }),
+    // Leave out the CMS login and admin pages.
+    sitemap({ filter: (page) => !/\/(cms|keystatic)(\/|$)/.test(new URL(page).pathname) }),
   ],
   vite: {
     plugins: [tailwindcss()],

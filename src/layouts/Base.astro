@@ -12,7 +12,6 @@ interface Props {
   type?: "website" | "article";
   /** ISO date (YYYY-MM-DD), for articles. */
   publishedDate?: string;
-  noindex?: boolean;
 }
 
 const {
@@ -21,7 +20,6 @@ const {
   image = siteData.shareImage,
   type = "website",
   publishedDate,
-  noindex = false,
 } = Astro.props;
 
 const fullTitle = title.includes(siteData.companyName) ? title : `${title} | ${siteData.companyName}`;
@@ -76,7 +74,6 @@ const structuredDataJson = JSON.stringify(structuredData).replace(/</g, "\\u003c
     <title>{fullTitle}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonicalUrl} />
-    {noindex && <meta name="robots" content="noindex" />}
     <link rel="sitemap" href="/sitemap-index.xml" />
 
     <meta property="og:type" content={type} />
