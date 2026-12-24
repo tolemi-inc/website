@@ -1,0 +1,31 @@
+# Search engines and AI crawlers may index this site, use it to answer
+# questions, and use it for model training.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /keystatic
+
+# AI crawlers, listed by name to make the permission explicit. A crawler obeys
+# only the group that names it, so this group repeats the rules above.
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /keystatic
+
+Sitemap: https://www.tolemi.com/sitemap-index.xml
