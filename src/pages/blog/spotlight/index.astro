@@ -48,12 +48,14 @@ const filterOptions = Array.from(
     color: colorForUseCase(slug),
   }))
   .sort((a, b) => a.label.localeCompare(b.label));
+
+const subheadline = "Product updates, launches, and what's new at Tolemi.";
 ---
 
-<Base title="Spotlight">
+<Base title="Spotlight" description={subheadline}>
   <PageHero
     headline="Spotlight"
-    subheadline="Product updates, launches, and what's new at Tolemi."
+    subheadline={subheadline}
   />
 
   <UseCaseFilterBar basePath="/blog/spotlight" options={filterOptions} />

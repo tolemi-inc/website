@@ -7,7 +7,7 @@ import CallToAction from "../components/blocks/CallToAction.astro";
 import teamData from "../../content/team/team.json";
 ---
 
-<Base title={teamData.title}>
+<Base title={teamData.title} description={teamData.subheadline} noindex>
   <PageHero headline={teamData.headline} subheadline={teamData.subheadline} />
   <TeamGrid members={teamData.members} />
   <CallToAction

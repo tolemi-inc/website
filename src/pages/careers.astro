@@ -16,7 +16,7 @@ const careersData = await reader.singletons.careersPage.read();
 if (!careersData) throw new Error("Careers page data not found");
 ---
 
-<Base title={careersData.title}>
+<Base title={careersData.title} description={careersData.subheadline || undefined}>
   <PageHero
     headline={careersData.headline}
     subheadline={careersData.subheadline}

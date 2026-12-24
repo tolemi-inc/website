@@ -33,7 +33,7 @@ const historyHtml = toHtml(bodyNodes.slice(leadEnd, splitAt));
 const historyClosingHtml = splitAt < bodyNodes.length ? toHtml(bodyNodes.slice(splitAt)) : '';
 ---
 
-<Base title={aboutData.title}>
+<Base title={aboutData.title} description={aboutData.subheadline || undefined}>
   <PageHero headline={aboutData.headline} subheadline={aboutData.subheadline} />
 
   <TeamPhotos featurePhoto={aboutData.teamPhoto} background="" />

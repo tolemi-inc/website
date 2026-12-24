@@ -7,6 +7,7 @@ import { colorForUseCase } from "../../../lib/useCaseColors";
 import { createReader } from '@keystatic/core/reader';
 import keystaticConfig from '../../../../keystatic.config';
 import { renderRichtext } from '../../../lib/richtext';
+import { excerpt } from '../../../lib/excerpt';
 
 export const prerender = true;
 
@@ -62,7 +63,7 @@ const otherPosts = allPosts
   });
 ---
 
-<Base title={post.title} description={post.description || undefined} image={post.image?.src || undefined} type="article">
+<Base title={post.title} description={post.description || excerpt(body.node)} image={post.image?.src || undefined} type="article" publishedDate={post.publishedDate || undefined}>
   <PageHero headline={post.title} subheadline={post.description} />
 
   {post.image?.src && (

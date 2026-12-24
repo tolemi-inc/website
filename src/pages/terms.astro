@@ -4,6 +4,7 @@ import PageHero from "../components/blocks/PageHero.astro";
 import { createReader } from '@keystatic/core/reader';
 import keystaticConfig from '../../keystatic.config';
 import { renderRichtext } from '../lib/richtext';
+import { excerpt } from '../lib/excerpt';
 
 export const prerender = true;
 
@@ -19,7 +20,7 @@ const lastUpdated = data.lastUpdated
   : "";
 ---
 
-<Base title={data.title}>
+<Base title={data.title} description={excerpt(body.node)}>
   <PageHero
     headline={data.headline || data.title}
     subheadline={lastUpdated ? `Last updated ${lastUpdated}` : undefined}

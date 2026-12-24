@@ -50,12 +50,14 @@ const filterOptions = Array.from(
     color: colorForUseCase(slug),
   }))
   .sort((a, b) => a.label.localeCompare(b.label));
+
+const subheadline = "How cities and agencies are using Tolemi to drive results.";
 ---
 
-<Base title="Case Studies">
+<Base title="Case Studies" description={subheadline}>
   <PageHero
     headline="Case Studies"
-    subheadline="How cities and agencies are using Tolemi to drive results."
+    subheadline={subheadline}
   />
 
   <UseCaseFilterBar basePath="/blog/case-studies" options={filterOptions} />
