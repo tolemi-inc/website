@@ -20,7 +20,7 @@
 
 All user-facing text must be editable from Keystatic. Content lives in `content/` as JSON singletons or Markdoc collections. Components receive text via props — never hardcode copy in components.
 
-- **Singletons** (single JSON): `content/pages/home.json`, `content/global/site.json`, `content/team/team.json`, `content/careers/careers.json`, `content/about/about.json`
+- **Singletons** (single JSON): `content/pages/home.json`, `content/global/site.json`, `content/careers/careers.json`, `content/about/about.json`
 - **Collections** (one dir per entry): `content/products/{slug}/`, `content/solutions/{slug}/`, `content/blog/{category}/{slug}/`
 - Keystatic schema is in `keystatic.config.ts` — update it when adding new content fields
 

@@ -555,34 +555,6 @@ export default config({
       },
     }),
 
-    teamPage: singleton({
-      label: 'Team Page',
-      path: 'content/team/team',
-      previewUrl: 'https://{branch}--tolemi.netlify.app/team',
-      format: { data: 'json' },
-      schema: {
-        title: fields.text({ label: 'Page Title', validation: { isRequired: true } }),
-        headline: fields.text({ label: 'Headline' }),
-        subheadline: fields.text({ label: 'Subheadline' }),
-        members: fields.array(
-          fields.object(
-            {
-              name: fields.text({ label: 'Name', validation: { isRequired: true } }),
-              title: fields.text({ label: 'Title' }),
-              bio: fields.text({ label: 'Bio', multiline: true }),
-              photo: imageWithAlt({
-                label: 'Photo',
-                directory: 'public/uploads',
-                publicPath: '/uploads/',
-              }),
-            },
-            { label: 'Team Member' }
-          ),
-          { label: 'Team Members', itemLabel: (props) => props.fields.name.value || 'Member' }
-        ),
-      },
-    }),
-
     careersPage: singleton({
       label: 'Careers Page',
       path: 'content/careers/careers',
